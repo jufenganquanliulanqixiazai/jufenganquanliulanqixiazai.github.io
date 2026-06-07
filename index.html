@@ -1,0 +1,151 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>飓风安全浏览器 - 极速安全的上网体验 | 飓风安全浏览器官方下载</title>
+<meta name="description" content="飓风安全浏览器，军工级安全防护，智能拦截恶意网站，保护您的上网隐私安全。极速内核，流畅不卡顿，免费下载飓风安全浏览器。">
+<meta name="keywords" content="飓风安全浏览器,飓风浏览器下载,安全浏览器,免费浏览器,上网安全防护,隐私保护浏览器">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Microsoft YaHei', sans-serif; background: #0a0e17; color: #e0e6ed; line-height: 1.7; overflow-x: hidden; }
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+header { background: linear-gradient(135deg, #0d1321 0%, #1a2332 50%, #0d1321 100%); border-bottom: 1px solid #1e2d42; position: sticky; top: 0; z-index: 100; }
+header .container { display: flex; justify-content: space-between; align-items: center; padding-top: 16px; padding-bottom: 16px; }
+.logo { font-size: 22px; font-weight: 700; color: #4fc3f7; letter-spacing: 1px; }
+.logo span { color: #ff6e40; }
+.hero { padding: 80px 0 60px; text-align: center; position: relative; overflow: hidden; background: radial-gradient(ellipse at 50% 0%, #1a3349 0%, #0a0e17 70%); }
+.hero::before { content: ''; position: absolute; top: -50%; left: -50%; width: 200%; height: 200%; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 800 800'%3E%3Ccircle cx='400' cy='400' r='350' fill='none' stroke='%231e3a5f' stroke-width='0.5'/%3E%3Ccircle cx='400' cy='400' r='250' fill='none' stroke='%231e3a5f' stroke-width='0.5'/%3E%3Ccircle cx='400' cy='400' r='150' fill='none' stroke='%231e3a5f' stroke-width='0.5'/%3E%3C/svg%3E") center/600px no-repeat; opacity: 0.3; animation: spin 60s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+.hero h1 { font-size: clamp(32px, 5vw, 52px); font-weight: 800; color: #fff; margin-bottom: 16px; position: relative; }
+.hero h1 span { background: linear-gradient(135deg, #4fc3f7, #29b6f6); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+.hero p { font-size: 18px; color: #8899aa; max-width: 680px; margin: 0 auto 32px; }
+.shield-icon { width: 80px; height: 80px; margin: 0 auto 32px; background: linear-gradient(135deg, #1565c0, #0d47a1); border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 60px rgba(21,101,192,0.4); }
+.shield-icon svg { width: 48px; height: 48px; fill: #fff; }
+.features { padding: 80px 0; background: #0d1321; }
+.features h2 { text-align: center; font-size: 32px; margin-bottom: 48px; color: #fff; }
+.features h2 span { color: #4fc3f7; }
+.feat-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 32px; }
+.feat-card { background: linear-gradient(135deg, #111a28, #151e30); border: 1px solid #1e2d42; border-radius: 12px; padding: 32px; transition: transform 0.3s, box-shadow 0.3s; }
+.feat-card:hover { transform: translateY(-4px); box-shadow: 0 12px 40px rgba(0,0,0,0.4); }
+.feat-icon { width: 56px; height: 56px; border-radius: 14px; display: flex; align-items: center; justify-content: center; margin-bottom: 20px; font-size: 28px; }
+.feat-card:nth-child(1) .feat-icon { background: rgba(21,101,192,0.2); color: #42a5f5; }
+.feat-card:nth-child(2) .feat-icon { background: rgba(255,110,64,0.2); color: #ff6e40; }
+.feat-card:nth-child(3) .feat-icon { background: rgba(102,187,106,0.2); color: #66bb6a; }
+.feat-card:nth-child(4) .feat-icon { background: rgba(171,71,188,0.2); color: #ab47bc; }
+.feat-card:nth-child(5) .feat-icon { background: rgba(255,183,77,0.2); color: #ffb74d; }
+.feat-card:nth-child(6) .feat-icon { background: rgba(38,198,218,0.2); color: #26c6da; }
+.feat-card h3 { font-size: 18px; color: #e0e6ed; margin-bottom: 10px; }
+.feat-card p { color: #8899aa; font-size: 14px; }
+.download-section { padding: 80px 0; text-align: center; background: linear-gradient(180deg, #0a0e17 0%, #111a28 100%); }
+.download-section h2 { font-size: 32px; color: #fff; margin-bottom: 16px; }
+.download-section p { color: #8899aa; margin-bottom: 40px; }
+.dl-buttons { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.dl-btn { display: inline-flex; align-items: center; gap: 10px; padding: 16px 36px; border-radius: 50px; font-size: 18px; font-weight: 600; text-decoration: none; transition: all 0.3s; border: none; cursor: pointer; }
+.dl-btn.pc { background: linear-gradient(135deg, #1565c0, #0d47a1); color: #fff; box-shadow: 0 8px 32px rgba(21,101,192,0.3); }
+.dl-btn.pc:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(21,101,192,0.5); }
+.dl-btn.mobile { background: linear-gradient(135deg, #ff6e40, #e64a19); color: #fff; box-shadow: 0 8px 32px rgba(255,110,64,0.3); }
+.dl-btn.mobile:hover { transform: translateY(-2px); box-shadow: 0 12px 40px rgba(255,110,64,0.5); }
+.dl-btn svg { width: 24px; height: 24px; fill: currentColor; }
+.mobile-dl { display: none; }
+.pc-dl { display: inline-flex; }
+.version { font-size: 13px; color: #556677; margin-top: 16px; }
+.stats-section { padding: 60px 0; background: #0d1321; }
+.stats-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; text-align: center; }
+.stat-item h3 { font-size: 36px; font-weight: 800; color: #4fc3f7; }
+.stat-item p { color: #8899aa; font-size: 14px; margin-top: 4px; }
+.safety-badge { padding: 60px 0; text-align: center; background: linear-gradient(135deg, #0d1321, #111a28); }
+.badges { display: flex; justify-content: center; gap: 40px; flex-wrap: wrap; }
+.badge-item { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+.badge-item .icon { width: 64px; height: 64px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 28px; background: #1a2332; border: 2px solid #1e2d42; }
+.badge-item span { color: #8899aa; font-size: 13px; }
+footer { background: #060a10; padding: 40px 0; text-align: center; border-top: 1px solid #1e2d42; }
+footer p { color: #445566; font-size: 13px; }
+@media (max-width: 768px) {
+  .hero { padding: 50px 0 40px; }
+  .features h2 { font-size: 24px; }
+  .feat-grid { grid-template-columns: 1fr; }
+  .stats-grid { grid-template-columns: repeat(2, 1fr); gap: 20px; }
+  .pc-dl { display: none; }
+  .mobile-dl { display: inline-flex; }
+  .dl-buttons { flex-direction: column; align-items: center; }
+  .badges { gap: 20px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="logo">飓风<span>安全</span>浏览器</div>
+  </div>
+</header>
+<section class="hero">
+  <div class="container">
+    <div class="shield-icon"><svg viewBox="0 0 24 24"><path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z"/></svg></div>
+    <h1>飓风<span>安全</span>浏览器</h1>
+    <p>专为安全而生的新一代浏览器。军工级加密防护，智能识别并拦截钓鱼、欺诈、恶意网站，让每一次上网都安心无忧。</p>
+  </div>
+</section>
+<section class="features">
+  <div class="container">
+    <h2>六大<span>核心</span>防护</h2>
+    <div class="feat-grid">
+      <div class="feat-card"><div class="feat-icon">&#128737;</div><h3>恶意网站拦截</h3><p>实时更新的恶意网址库，自动拦截钓鱼、欺诈、挂马网站，保障您的财产安全。</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128274;</div><h3>隐私无痕模式</h3><p>一键开启无痕浏览，不保存任何浏览记录、Cookie和表单数据，保护个人隐私。</p></div>
+      <div class="feat-card"><div class="feat-icon">&#9889;</div><h3>极速双核引擎</h3><p>Chromium内核与自研加速引擎双重驱动，网页加载速度提升40%，流畅不卡顿。</p></div>
+      <div class="feat-card"><div class="feat-icon">&#127760;</div><h3>广告智能过滤</h3><p>内置强力广告过滤规则，自动屏蔽弹窗广告、视频广告，还你清爽的浏览体验。</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128190;</div><h3>下载安全检测</h3><p>文件下载前自动进行安全扫描，防止病毒木马入侵，让下载更放心。</p></div>
+      <div class="feat-card"><div class="feat-icon">&#128736;</div><h3>反追踪技术</h3><p>阻止网站跟踪器和第三方Cookie收集您的行为数据，远离大数据杀熟。</p></div>
+    </div>
+  </div>
+</section>
+<section class="stats-section">
+  <div class="container">
+    <div class="stats-grid">
+      <div class="stat-item"><h3>5000万+</h3><p>全球用户</p></div>
+      <div class="stat-item"><h3>99.9%</h3><p>恶意拦截率</p></div>
+      <div class="stat-item"><h3>0.5秒</h3><p>极速启动</p></div>
+      <div class="stat-item"><h3>7x24h</h3><p>安全守护</p></div>
+    </div>
+  </div>
+</section>
+<section class="download-section">
+  <div class="container">
+    <h2>立即下载 飓风安全浏览器</h2>
+    <p>免费下载，畅享军工级安全上网体验</p>
+    <div class="dl-buttons">
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn pc pc-dl">
+        <svg viewBox="0 0 24 24"><path d="M20 15v4c0 1.1-.9 2-2 2H6c-1.1 0-2-.9-2-2v-4M12 2v12M8 11l4 4 4-4"/></svg>
+        Windows 版下载
+      </a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn mobile mobile-dl">
+        <svg viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+        Android 版下载
+      </a>
+      <a href="https://www.xiazai.889988.info/" rel="nofollow" class="dl-btn mobile mobile-dl">
+        <svg viewBox="0 0 24 24"><path d="M17 1.01L7 1c-1.1 0-2 .9-2 2v18c0 1.1.9 2 2 2h10c1.1 0 2-.9 2-2V3c0-1.1-.9-1.99-2-1.99zM17 19H7V5h10v14z"/></svg>
+        iOS 版下载
+      </a>
+    </div>
+    <p class="version">最新版本 v8.6.2 | Windows / macOS / Android / iOS</p>
+  </div>
+</section>
+<section class="safety-badge">
+  <div class="container">
+    <div class="badges">
+      <div class="badge-item"><div class="icon">&#127942;</div><span>通过国家信息安全评测</span></div>
+      <div class="badge-item"><div class="icon">&#128187;</div><span>兼容主流操作系统</span></div>
+      <div class="badge-item"><div class="icon">&#128179;</div><span>多家银行安全认证</span></div>
+      <div class="badge-item"><div class="icon">&#128200;</div><span>性能跑分业界领先</span></div>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="container">
+    <p>&copy; 2026 飓风安全浏览器 版权所有 | 极速 · 安全 · 无忧</p>
+  </div>
+</footer>
+<script charset="UTF-8" id="LA_COLLECT" src="//sdk.51.la/js-sdk-pro.min.js"></script>
+<script>LA.init({id:"Ju40pEfBnabx2cSK",ck:"Ju40pEfBnabx2cSK"})</script>
+</body>
+</html>
